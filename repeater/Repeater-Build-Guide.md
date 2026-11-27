@@ -120,7 +120,7 @@ Gather the parts that you need to put the repeater together.
 
 ## Install the GPS
 
-Install the 12500 GPS into slot A on the RAK radio.
+Install the 12501 GPS into slot A on the RAK radio.
 
 ![GPS 1](./pics/gps-1.jpg)
 
